@@ -155,6 +155,52 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
 .sph .cprA .fr{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;animation:fr8 .545s steps(1,end) infinite}
 @keyframes fr8{0%{opacity:1}12.5%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.sph .cprA .fr{display:none}}
+
+/* v6 sales sections */
+.nav a,.logo,.hd .call{white-space:nowrap}
+@media (min-width:860px){.hd .wrap{max-width:1240px}.nav{gap:18px}}
+@media (min-width:860px) and (max-width:1239px){.nav a[href="#golden"],.nav a[href="#cpr"]{display:none}}
+@media (min-width:860px) and (max-width:1023px){.nav{gap:14px;font-size:14px}.nav a[href="#equip"]{display:none}}
+
+.rec{margin-top:26px;display:grid;gap:14px;max-width:760px}
+.rbar{display:grid;grid-template-columns:120px 1fr 36px;align-items:center;gap:10px}
+.rbl{font-size:14px;font-weight:800;color:#C9D3E3;line-height:1.3}
+.rbt{height:16px;background:rgba(255,255,255,.09);border-radius:8px;overflow:hidden}
+.rbt i{display:block;height:100%;width:0;background:var(--gold);border-radius:8px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.rec.in .rbt i{width:var(--w)}
+.rbar b{font-size:22px;font-weight:900;color:#fff;text-align:right}
+.rchip{margin-top:22px;display:inline-flex;align-items:center;gap:10px;border:1px solid #2E4D7E;border-radius:999px;padding:7px 16px 7px 7px;font-size:15px;font-weight:800;color:#fff}
+.rchip span{background:var(--red);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px}
+.rvw{margin-top:24px;display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.rvw::-webkit-scrollbar{display:none}
+.rvc{scroll-snap-align:start;margin:0;background:var(--bg);border-radius:16px;padding:24px 20px 18px;position:relative;display:flex;flex-direction:column;justify-content:space-between}
+.rvc:before{content:'\201C';position:absolute;left:16px;top:2px;font-size:54px;font-weight:900;color:var(--gold);line-height:1}
+.rvc blockquote{margin:20px 0 0;font-size:16px;font-weight:700;line-height:1.65;color:var(--ink)}
+.rvc figcaption{margin-top:14px;font-size:13px;font-weight:800;color:var(--gray)}
+.rvhint{margin-top:10px;font-size:13px;color:var(--gray);font-weight:700}
+.lawg{margin-top:26px;display:grid;gap:18px}
+.lawbox{background:#fff;border:2.5px solid var(--navy);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:2px}
+.lw1{font-size:16px;font-weight:800;color:var(--navy)}.lw2{font-size:46px;font-weight:900;color:var(--red);letter-spacing:-1.5px;line-height:1.15}.lw3{font-size:18px;font-weight:800;color:var(--navy)}.lw3 b{color:var(--red)}.lw4{margin-top:10px;font-size:12.5px;color:var(--gray)}
+.lawck p{display:flex;gap:10px;align-items:flex-start;font-size:16px;font-weight:700;line-height:1.55;color:var(--ink);margin-top:12px}.lawck p:first-child{margin-top:0}
+.lawck i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy);font-style:normal;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:14px;margin-top:0}
+.lawck p b{color:var(--navy);font-weight:900}
+.lawcal{margin-top:16px;background:#FFF5E1;border-radius:14px;padding:14px 16px;font-size:15px;font-weight:700;color:#6B4500;line-height:1.6}.lawcal b{display:block;color:var(--red);font-size:14px;margin-bottom:2px}
+.docg{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.docc{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:3px}
+.docc em{align-self:flex-start;font-style:normal;font-size:11px;font-weight:900;background:var(--red);color:#fff;border-radius:5px;padding:2px 6px;margin-bottom:6px}
+.docc b{font-size:16.5px;font-weight:900;color:var(--navy);letter-spacing:-.4px}.docc span{font-size:13px;color:var(--gray);font-weight:700}
+.docbtn{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px}
+.docbtn a{display:flex;align-items:center;justify-content:center;height:54px;border-radius:14px;font-size:16.5px;font-weight:900;text-decoration:none}
+.docbtn .kk{background:#FEE500;color:#191600}.docbtn .ml{background:var(--navy);color:#fff}
+.faqw{margin-top:22px;border-top:1px solid var(--line);max-width:820px}
+.fq{border-bottom:1px solid var(--line)}
+.fq summary{list-style:none;cursor:pointer;padding:18px 44px 18px 0;font-size:17px;font-weight:800;color:var(--navy);position:relative;letter-spacing:-.4px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary:after{content:'+';position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:700;color:var(--gold);transition:transform .2s}
+.fq[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.fq p{padding:0 8px 18px 0;font-size:15.5px;line-height:1.7;color:var(--gray)}
+@media (min-width:860px){.rbar{grid-template-columns:170px 1fr 44px;gap:14px}.rbl{font-size:15.5px}.rvw{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;overflow:visible}.rvhint{display:none}.lawg{grid-template-columns:380px 1fr;gap:36px;align-items:center}.docg{grid-template-columns:repeat(4,1fr)}}
+@media (prefers-reduced-motion:reduce){.rbt i{transition:none}}
 </style></head><body><header class="hd"><div class="wrap"><a class="logo" href="#top"><svg class="lg" role="img" aria-label="골든타임 BLS교육원 로고" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
   <defs>
     <linearGradient id="ringH" x1="0" y1="0" x2="1" y2="1">
@@ -187,7 +233,7 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
   <path d="M58 100 H80 L85 92 L90 108 L95 96 H105 L110 106 L115 94 L120 100 H142" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M104 78 L92 101 H100 L95 122 L110 96 H102 Z" fill="#F2B33D" stroke="#B9801A" stroke-width="1"/>
 </svg><span>골든타임 <b>BLS</b>교육원</span></a>
-<nav class="nav"><a href="#ceo">강사 소개</a><a href="#golden">골든타임</a><a href="#cpr">심폐소생술 순서</a><a href="#equip">교육 장비</a><a href="#curr">교육 내용</a><a href="#target">교육 대상</a><a href="#apply">신청 방법</a></nav>
+<nav class="nav"><a href="#ceo">강사 소개</a><a href="#record">실적·후기</a><a href="#golden">골든타임</a><a href="#cpr">심폐소생술 순서</a><a href="#equip">교육 장비</a><a href="#curr">교육 내용</a><a href="#target">교육 대상</a><a href="#faq">자주 묻는 질문</a><a href="#apply">신청 방법</a></nav>
 <a class="call" href="tel:01036129060"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>전화 문의</a></div></header>
 <section class="hero" id="top"><div class="bg"></div><div class="wrap"><div class="hgrid">
 <div class="ht"><span class="pill">간호사 대표 직강</span><h1>심폐소생술<br><em>응급처치 교육</em></h1><p class="sub">간호사 대표가 <span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>직접 찾아갑니다</span></span></p><p class="who">학교 교직원 연수 · 공공기관 · 기업체 · <span style="white-space:nowrap">민방위·사회복무요원</span></p></div>
@@ -198,6 +244,33 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
 <div class="ceo"><div class="ph" role="img" aria-label="조용연 대표 교육 현장"></div><div><p class="nm">조용연<small>대표</small></p><p class="ps">간호사 · 응급처치 &amp; 심폐소생술 전문 강사</p>
 <div class="creds"><span class="r">간호사</span><span>AHA BLS Instructor</span><span>KBLS Instructor</span><span>EMT</span><span>Emergency Medical Care Instructor</span></div>
 <p class="lead">미국심장협회(AHA)와 한국 심폐소생술 가이드라인을 기준으로 강의합니다. 설명보다 직접 몸으로 익히는 실습에 가장 많은 시간을 씁니다.</p></div></div></div></section>
+<section class="sec dark" id="record"><div class="wrap"><p class="lab">교육 실적</p>
+<h2 class="h2">블로그에 기록한 교육만<br><span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>128회</span></span></h2>
+<p class="lead">2023년 5월부터 다녀온 교육 현장을 블로그에 하나하나 기록해 왔어요.</p>
+<div class="rec">
+<div class="rbar"><span class="rbl">학교 (교직원·학생)</span><span class="rbt"><i style="--w:100%"></i></span><b>59</b></div>
+<div class="rbar"><span class="rbl">공공기관·지자체·군</span><span class="rbt"><i style="--w:66%"></i></span><b>39</b></div>
+<div class="rbar"><span class="rbl">교육대학·대학</span><span class="rbt"><i style="--w:27%"></i></span><b>16</b></div>
+<div class="rbar"><span class="rbl">기업·의료·복지</span><span class="rbt"><i style="--w:24%"></i></span><b>14</b></div>
+</div>
+<div class="rchip"><span>현장 의료지원</span>2024 강원 동계청소년올림픽</div>
+<p class="src">네이버 블로그(skycho22)에 올린 교육 기록 글 기준(2023.5~2026.11)이에요. 블로그에 올리지 않은 교육은 빠져 있어요.</p></div></section>
+<section class="sec" id="review"><div class="wrap"><p class="lab">담당자 후기</p>
+<h2 class="h2">교육 끝나고 받은<br><span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>실제 메시지</span></span></h2>
+<p class="lead">교육을 마치고 담당자분들이 보내 주신 메시지를 그대로 옮겼어요.</p>
+<div class="rvw"><figure class="rvc"><blockquote>학교 선생님들께서 강사님이 너무 임팩트 있게 잘 해주셨다고, 여태 받은 심폐소생술 연수랑 다르다고 다들 말씀하셔서 제가 칭찬받는 것 같아서 기분이 좋았어요. 내년에도 잘 부탁드립니다</blockquote><figcaption>교직원 연수 담당 선생님</figcaption></figure><figure class="rvc"><blockquote>선생님들께서 이제까지 여러 번 교육을 받아 보았는데 차별화된 피드백을 해주셔서 넘 좋았다고 칭찬을 해주셔서 저도 기분이 좋았습니다. 내년에 뵙겠습니다^^</blockquote><figcaption>교직원 연수 담당 선생님</figcaption></figure><figure class="rvc"><blockquote>강의평은 많은 선생님들께서 즐겁고 알찬 수업이었다고 말씀하셨습니다. 강사님 열정이 대단하시다고 하십니다^^</blockquote><figcaption>교직원 연수 담당 선생님</figcaption></figure><figure class="rvc"><blockquote>언제나 최고의 교육이세요. 내년에는 좀 더 일찍 연락드리겠습니다^^</blockquote><figcaption>교직원 연수 담당 선생님</figcaption></figure><figure class="rvc"><blockquote>교육 너무 재밌고 유익했습니다!! 같이 교육했던 직원들 모두를 대표해서 감사 인사 전합니다</blockquote><figcaption>기관 교육 담당자</figcaption></figure><figure class="rvc"><blockquote>역시나 명강의! 최고십니다~ 넘 수고하셨습니다. 다음에 또 뵙겠습니다~^^</blockquote><figcaption>교직원 연수 담당 선생님</figcaption></figure></div>
+<p class="rvhint">옆으로 넘겨 보세요 →</p></div></section>
+<section class="sec alt" id="law"><div class="wrap"><p class="lab">학교 담당 선생님께</p>
+<h2 class="h2">교직원 심폐소생술 연수,<br><span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>매년 꼭 해야 하는</span></span> 법정 연수예요</h2>
+<div class="lawg">
+<div class="lawbox"><span class="lw1">모든 교직원 · 매 학년도</span><span class="lw2">3시간 이상</span><span class="lw3">그중 <b>실습 2시간</b> 포함</span><span class="lw4">학교보건법 제9조의2 · 같은 법 시행규칙 별표 9</span></div>
+<div class="lawck">
+<p><i>✓</i><span>장비 20세트를 가져가 <b>기다리는 시간을 최소화하며</b> 한 분 한 분 실습합니다</span></p>
+<p><i>✓</i><span>영아·소아·성인 심폐소생술, 심장충격기(AED), 기도폐쇄 처치까지 직접 해 봅니다</span></p>
+<p><i>✓</i><span>대표가 직접, 미국심장협회(AHA)와 한국 심폐소생술 가이드라인 기준으로 강의합니다</span></p>
+<div class="lawcal"><b>미리 잡으세요</b>학교는 매년 3월 31일까지 그해 교육계획을 세워요. 1~2월에 미리 문의하시면 원하는 날짜로 잡기 쉬워요.</div>
+</div></div>
+<p class="src">근거: 학교보건법 제9조의2 제2항, 학교보건법 시행규칙 [별표 9]</p></div></section>
 <section class="sec dark"><div class="wrap"><p class="lab">골든타임 BLS의 약속</p><h2 class="h2">생명을 지키는 4분,<br>몸으로 익히는 교육</h2><div class="pms">
 <div class="pm"><span class="ck">✓</span><div><b>최신 가이드라인 준수</b><p>미국심장협회(AHA)·한국 심폐소생술 가이드라인 기준으로 강의</p></div></div>
 <div class="pm"><span class="ck">✓</span><div><b>대표가 직접 강의</b><p>다른 강사가 대신하지 않고, 간호사인 대표가 직접 진행</p></div></div>
@@ -282,6 +355,19 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
 <div class="tgc"><b>민방위<br>사회복무요원</b><p>재난안전 · 응급처치</p></div><div class="tgc"><b>기업체</b><p>심폐소생술(기본소생술), 응급처치 교육이 필요한 모든 기업체</p></div></div></div></section>
 <section class="sec"><div class="wrap"><p class="lab">교육 현장</p><h2 class="h2">실제 교육 현장입니다</h2>
 <div class="gal"><div style="background-image:url(img/g1.jpg)"></div><div style="background-image:url(img/g2.jpg)"></div><div style="background-image:url(img/g3.jpg)"></div><div style="background-image:url(img/g4.jpg)"></div><div style="background-image:url(img/g5.jpg)"></div><div style="background-image:url(img/g6.jpg)"></div></div></div></section>
+<section class="sec alt" id="docs"><div class="wrap"><p class="lab">기안용 자료</p>
+<h2 class="h2">공문·기안에 필요한 자료,<br><span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>요청하시면 보내 드려요</span></span></h2>
+<div class="docg">
+<div class="docc"><em>PDF</em><b>교육 계획서</b><span>과정 · 시간표</span></div>
+<div class="docc"><em>PDF</em><b>강사 이력 · 자격</b><span>AHA · KBLS · EMT</span></div>
+<div class="docc"><em>PDF</em><b>사업자등록증</b><span>계약 · 지급용</span></div>
+<div class="docc"><em>PDF</em><b>견적서</b><span>인원 · 시간별</span></div>
+</div>
+<div class="docbtn"><a class="kk" href="https://open.kakao.com/o/sHrWp5Yi" target="_blank" rel="noopener">카톡으로 요청</a><a class="ml" href="mailto:skycho22@hanmail.net?subject=%5B%EA%B8%B0%EC%95%88%EC%9A%A9%20%EC%9E%90%EB%A3%8C%20%EC%9A%94%EC%B2%AD%5D%20%EA%B8%B0%EA%B4%80%EB%AA%85%20%2F%20%EB%8B%B4%EB%8B%B9%EC%9E%90%EB%AA%85&body=%EA%B8%B0%EA%B4%80%EB%AA%85%3A%0A%EB%8B%B4%EB%8B%B9%EC%9E%90%20%EC%84%B1%ED%95%A8%C2%B7%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0A%ED%95%84%EC%9A%94%ED%95%9C%20%EC%9E%90%EB%A3%8C(%EA%B5%90%EC%9C%A1%20%EA%B3%84%ED%9A%8D%EC%84%9C%20%2F%20%EA%B0%95%EC%82%AC%20%EC%9D%B4%EB%A0%A5%C2%B7%EC%9E%90%EA%B2%A9%20%2F%20%EC%82%AC%EC%97%85%EC%9E%90%EB%93%B1%EB%A1%9D%EC%A6%9D%20%2F%20%EA%B2%AC%EC%A0%81%EC%84%9C)%3A%0A%EA%B5%90%EC%9C%A1%20%ED%9D%AC%EB%A7%9D%20%EB%82%A0%EC%A7%9C%C2%B7%EC%9D%B8%EC%9B%90%3A%0A">메일로 요청</a></div>
+<p class="src">기관명과 필요한 자료를 알려 주시면 맞춰서 보내 드려요.</p></div></section>
+<section class="sec" id="faq"><div class="wrap"><p class="lab">자주 묻는 질문</p>
+<h2 class="h2">문의 전에 <span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>먼저 확인하세요</span></span></h2>
+<div class="faqw"><details class="fq" open><summary>비용은 어떻게 되나요?</summary><p>인원, 교육 시간, 장소에 따라 달라서 기관마다 견적으로 안내해 드려요. 카톡이나 전화로 기관명·인원·희망 날짜를 알려 주세요.</p></details><details class="fq"><summary>강의는 누가 하나요?</summary><p>다른 강사에게 맡기지 않고 조용연 대표가 직접 강의합니다. 간호사이며 AHA BLS Instructor, KBLS Instructor, EMT 자격을 갖고 있어요.</p></details><details class="fq"><summary>실습은 얼마나 하나요?</summary><p>성인 마네킹, 영아 마네킹, 교육용 AED를 각 20개씩 가져가서 기다리는 시간을 최소화하며 한 분 한 분 직접 실습해요. 심장충격기(AED)는 한 분이 1회 이상 직접 사용해 봅니다.</p></details><details class="fq"><summary>교육 당일 무엇을 준비하면 되나요?</summary><p>장비는 모두 싣고 갑니다. 교육 2시간 전에 도착해 장비를 세팅하고 좌석을 배치해요. 장소와 인원은 일정을 정할 때 함께 맞춰요.</p></details><details class="fq"><summary>위생은 괜찮나요?</summary><p>글로브와 페이스실드는 한 분 한 분 개인별로 드려요.</p></details><details class="fq"><summary>학생 교육도 하나요?</summary><p>네. 희망하는 학교는 학생 교육을 무료로 진행할 수 있어요. 일정은 문의 주시면 함께 정해요.</p></details><details class="fq"><summary>언제 신청하면 좋을까요?</summary><p>학교는 매년 3월 31일까지 그해 교육계획을 세워요. 1~2월에 미리 문의하시면 원하는 날짜로 잡기 쉬워요.</p></details></div></div></section>
 <section class="sec alt" id="apply"><div class="wrap"><p class="lab">교육 신청 방법</p><h2 class="h2">신청은 <span class="hl"><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 40 1, 80 10, 120 5 S 200 1, 240 7 S 288 3, 298 6 L 296 33 C 262 39, 222 30, 182 36 S 102 39, 62 33 S 16 38, 5 35 C 1 26, 6 16, 3 7 Z"/></svg><span>간단하게</span></span></h2><div class="steps">
 <div class="stp"><span class="n">1</span><div><b>카톡 · 전화 · 메일로 문의</b><p>기관명 · 인원 · 희망 날짜 · 장소</p></div></div>
 <div class="stp"><span class="n">2</span><div><b>일정 협의</b><p>날짜 · 장소 · 인원 확정</p></div></div>
@@ -325,4 +411,4 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
 const VCARD=["BEGIN:VCARD","VERSION:3.0","N:조;용연;;;","FN:조용연","ORG:골든타임 BLS교육원","TITLE:대표 (간호사, AHA BLS Instructor)","TEL;TYPE=CELL:"+TEL,"TEL;TYPE=WORK:02-844-1235","EMAIL;TYPE=INTERNET:"+EMAIL,"URL:https://blog.naver.com/skycho22","NOTE:심폐소생술 & 응급처치 교육 (교직원·기관·기업·민방위)","END:VCARD"].join("\r\n");
 const toast=(m)=>{const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(window.__t);window.__t=setTimeout(()=>t.classList.remove("show"),2200);};
 document.getElementById("saveBtn").addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([VCARD],{type:"text/vcard;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="조용연_골든타임BLS교육원.vcf";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);toast("연락처 파일을 열면 바로 저장됩니다");});
-(function(){document.querySelectorAll('.sc .cnt').forEach(function(el){var n=1;setInterval(function(){n=n>=30?1:n+1;el.textContent=n;},545);});})();(function(){var c=document.querySelectorAll('#cpr .st7'),w=document.querySelector('#cpr .steps7');function all(){c.forEach(function(e){e.classList.add('in')})}if(!w||!('IntersectionObserver' in window))return;w.classList.add('rv');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=[].indexOf.call(c,e.target)%3;setTimeout(function(){e.target.classList.add('in')},i*140);io.unobserve(e.target);}})},{threshold:.1});c.forEach(function(e){io.observe(e)});setTimeout(all,4000);document.querySelectorAll('.sph .tc').forEach(function(el){var n=1;setInterval(function(){n=n>=10?1:n+1;el.textContent=n;},1000);});})();(function(){var c=document.querySelector('.sph .cnt'),f=document.querySelector('.sph .cprA .fr');if(!c)return;var n=1;function up(){n=n>=30?1:n+1;c.textContent=n;}if(f&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){f.addEventListener('animationiteration',up);}else{setInterval(up,545);}})();</script></body></html>
+(function(){document.querySelectorAll('.sc .cnt').forEach(function(el){var n=1;setInterval(function(){n=n>=30?1:n+1;el.textContent=n;},545);});})();(function(){var c=document.querySelectorAll('#cpr .st7'),w=document.querySelector('#cpr .steps7');function all(){c.forEach(function(e){e.classList.add('in')})}if(!w||!('IntersectionObserver' in window))return;w.classList.add('rv');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=[].indexOf.call(c,e.target)%3;setTimeout(function(){e.target.classList.add('in')},i*140);io.unobserve(e.target);}})},{threshold:.1});c.forEach(function(e){io.observe(e)});setTimeout(all,4000);document.querySelectorAll('.sph .tc').forEach(function(el){var n=1;setInterval(function(){n=n>=10?1:n+1;el.textContent=n;},1000);});})();(function(){var c=document.querySelector('.sph .cnt'),f=document.querySelector('.sph .cprA .fr');if(!c)return;var n=1;function up(){n=n>=30?1:n+1;c.textContent=n;}if(f&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){f.addEventListener('animationiteration',up);}else{setInterval(up,545);}})();(function(){var r=document.querySelector('.rec');if(!r)return;if(!('IntersectionObserver' in window)){r.classList.add('in');return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('in');io.disconnect();}})},{threshold:.3});io.observe(r);setTimeout(function(){r.classList.add('in')},6000);})();</script></body></html>
