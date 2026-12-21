@@ -236,17 +236,30 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
 .eqk-t{font-size:26px;font-weight:900;line-height:1.35;letter-spacing:-1px;word-break:keep-all}
 .eqk em{font-style:normal;color:var(--gold)}
 .eqk-l{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
-.eqk-l li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.07);border-radius:14px;padding:15px 14px}
+.eqk-l li{background:#1C3157;border-radius:14px;padding:15px 14px 16px}
+.eqk-q{display:flex;gap:12px;align-items:center}
 .eqk-l .n{flex:0 0 36px;height:36px;border-radius:10px;background:var(--gold);color:var(--navy);font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center}
 .eqk-l b{display:block;font-size:19px;font-weight:900;letter-spacing:-.4px;line-height:1.35;word-break:keep-all}
 .eqk-l p{margin-top:2px;font-size:16px;line-height:1.5;color:#C9D3E3;font-weight:500;word-break:keep-all}
 .eqk-b{margin-top:14px;border:2px solid var(--gold);border-radius:14px;background:rgba(242,179,61,.08);padding:15px 14px;text-align:center;font-size:17.5px;font-weight:900;line-height:1.5;word-break:keep-all}
 .eqk-s{margin-top:12px;font-size:13px;color:#9FB0C8;line-height:1.6}
+
+/* 2026-12-21 체크리스트 답 칸 '골든타임은요' */
+.eqk-a{position:relative;margin-top:14px;background:var(--gold);color:var(--navy);border-radius:12px;padding:11px 14px 12px}
+.eqk-a:before{content:"";position:absolute;left:56px;top:-10px;border-left:10px solid transparent;border-right:10px solid transparent;border-bottom:11px solid var(--gold)}
+.eqk-a .k{display:block;font-size:16px;font-weight:900;letter-spacing:-.4px}
+.eqk-a .a{display:block;font-size:20px;font-weight:900;letter-spacing:-.6px;line-height:1.35;word-break:keep-all}
+.eqk-a .a span{display:block}
 @media (min-width:860px){
 .eqk{margin-top:36px;padding:36px 36px 26px}
 .eqk-t{font-size:34px}
 .eqk-l{margin-top:24px;gap:12px}
-.eqk-l li{padding:18px 20px;gap:16px}
+.eqk-l li{padding:18px 20px 20px}
+.eqk-q{gap:16px}
+.eqk-a{margin-left:58px;display:flex;align-items:baseline;gap:14px;padding:12px 20px 13px}
+.eqk-a .k{font-size:18px;white-space:nowrap;flex:none}
+.eqk-a .a{font-size:23px}
+.eqk-a:before{left:24px}
 .eqk-l .n{flex-basis:42px;height:42px;font-size:20px}
 .eqk-l b{font-size:21px}
 .eqk-l p{font-size:17px}
@@ -348,11 +361,11 @@ a{color:inherit;text-decoration:none}.wrap{max-width:1040px;margin:0 auto;paddin
 <div class="fact"><b>액트패스트(Act+Fast)</b> · 미국 적십자와 미 육군도 쓰는 기도폐쇄 훈련 조끼예요. 복부 밀어내기를 정확하게 하면 폼 마개가 튀어나와 바로 확인됩니다.<a href="https://blog.naver.com/skycho22/224524470476" target="_blank" rel="noopener" style="display:block;margin-top:8px;color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px">기도폐쇄 조끼 실습 이야기 보기 (블로그)</a></div></div>
 <div class="eqk"><h3 class="eqk-t">섭외할 때 묻고<br><em>당일 장비</em>를 확인하세요</h3>
 <ol class="eqk-l">
-<li><span class="n">1</span><div><b>성인 마네킹</b><p>어떤 제품, 몇 개? 깊이·이완·속도 피드백이 되나요?</p></div></li>
-<li><span class="n">2</span><div><b>영아 마네킹</b><p>어떤 제품, 몇 개?</p></div></li>
-<li><span class="n">3</span><div><b>심장충격기 트레이너</b><p>어떤 제품, 몇 개?</p></div></li>
-<li><span class="n">4</span><div><b>기도폐쇄 조끼</b><p>어떤 제품, 몇 개?</p></div></li>
-<li><span class="n">5</span><div><b>페이스실드·라텍스 장갑</b><p>한 분씩 따로 주나요?</p></div></li>
+<li><div class="eqk-q"><span class="n">1</span><div><b>성인 마네킹</b><p>어떤 제품, 몇 개? 깊이·이완·속도 피드백이 되나요?</p></div></div><div class="eqk-a"><span class="k">골든타임은요 ▶</span><span class="a"><span>래어달 리틀 애니 QCPR 20개</span><span>깊이·속도·이완 실시간 피드백</span></span></div></li>
+<li><div class="eqk-q"><span class="n">2</span><div><b>영아 마네킹</b><p>어떤 제품, 몇 개?</p></div></div><div class="eqk-a"><span class="k">골든타임은요 ▶</span><span class="a">래어달 베이비 애니 20개</span></div></li>
+<li><div class="eqk-q"><span class="n">3</span><div><b>심장충격기 트레이너</b><p>어떤 제품, 몇 개?</p></div></div><div class="eqk-a"><span class="k">골든타임은요 ▶</span><span class="a">래어달 AED 트레이너 20개</span></div></li>
+<li><div class="eqk-q"><span class="n">4</span><div><b>기도폐쇄 조끼</b><p>어떤 제품, 몇 개?</p></div></div><div class="eqk-a"><span class="k">골든타임은요 ▶</span><span class="a">액트패스트 조끼 10개</span></div></li>
+<li><div class="eqk-q"><span class="n">5</span><div><b>페이스실드·라텍스 장갑</b><p>한 분씩 따로 주나요?</p></div></div><div class="eqk-a"><span class="k">골든타임은요 ▶</span><span class="a">한 분 한 분 개인별로 드려요</span></div></li>
 </ol>
 <p class="eqk-b">인원에 맞는 장비를 직접 가져오면 <em>연수 만족도가 높아져요</em></p>
 <p class="eqk-s">출처: 학교보건법 시행규칙 [별표 9](실습 2시간)</p></div></div></section>
